@@ -1,0 +1,86 @@
+# Story data for the 3 December 2026 front page.
+# Every item happened, or was first reported, on Thursday 3 December 2026
+# (in some time zone), and carries the outlet that reported it.
+# Fields: region, icon, headline, deck, source.
+
+STORIES = [
+    ("EUROPE", "missile", "Russian missile hits Kyiv shopping mall",
+     "Oasis mall in Obolon struck on third day of daytime attacks; 4 killed, 26 wounded.", "AP"),
+    ("EUROPE", "building", "Barrage kills 24+ across Ukraine",
+     "German embassy hit; 6 die in Kharkiv.", "BBC / Reuters"),
+    ("EUROPE", "stamp", "EU agrees to curb Russian visas",
+     "Tourist visas cut to a minimum.", "Reuters"),
+    ("EUROPE", "atom", "Denmark joins France's nuclear deterrence",
+     "Copenhagen signs up, keeps own policy.", "Reuters"),
+    ("EUROPE", "coin", "Serbia arrests two Russians",
+     "Crypto sweep seizes cash, coins.", "AP"),
+    ("ASIA", "parliament", "India backs 850-seat parliament bill",
+     "Lok Sabha to grow 550 to 850 seats.", "AP / Reuters"),
+    ("ASIA", "train", "Kim Jong Un ends China state visit",
+     "Tianjin port tour, then home by train.", "Reuters"),
+    ("ASIA", "satellite", "China space-weapon test confirmed",
+     "US confirms anti-satellite test.", "BBC / Reuters"),
+    ("ASIA", "wave", "Nepal declares 3,915 flood missing dead",
+     "Families can now seek compensation.", "ITV News"),
+    ("MIDDLE EAST", "missile", "Houthi missile intercepted over Riyadh",
+     "Falling debris injures four people.", "AFP"),
+    ("MIDDLE EAST", "anchor", "Syria's navy chief killed",
+     "Four officers die at Saudi base.", "AP / Reuters"),
+    ("MIDDLE EAST", "tent", "Gaza storm floods 20,000+ tents",
+     "Camps swamped; a boy of five drowns.", "AP"),
+    ("MIDDLE EAST", "ship", "Iran says tanker hit sea mine in Hormuz",
+     "Claimed mine strike; unverified.", "Reuters"),
+    ("MIDDLE EAST", "flag", "Hezbollah crowds block Beirut roads",
+     "Third day of explosives-case protests.", "Reuters"),
+    ("AFRICA", "wheat", "Famine risk rises across Sudan",
+     "19m+ face acute hunger, UN says.", "UN / AP"),
+]
+STORIES += [
+    ("AFRICA", "handshake", "UAE quits US-led Sudan peace quad",
+     "Walkout over ceasefire disagreements.", "Reuters"),
+    ("AFRICA", "ballot", "Ethiopia backs shift to a presidency",
+     "Abiy Ahmed eyes presidency in 2027.", "Reuters"),
+    ("AFRICA", "footsteps", "Thousands flee Congo to Burundi",
+     "UNICEF appeals for refugee aid.", "UNICEF / BBC"),
+    ("AMERICAS", "document", "Senate passes Epstein-files bill",
+     "Unanimous vote after House 419-4 sends disclosure bill to Trump.", "Reuters / AP"),
+    ("AMERICAS", "chip", "Huang: Nvidia chips were smuggled to China",
+     "CEO grilled for three hours in first public Senate hearing.", "Reuters"),
+    ("AMERICAS", "gavel", "Justices signal doubt on AR-15 bans",
+     "Court sceptical of semiautomatic bans.", "AP / Reuters"),
+    ("AMERICAS", "chart", "US jobless claims lowest since 1969",
+     "Filings fall to 181,000 in holiday week.", "Reuters / AP"),
+    ("AMERICAS", "leaf", "Canada concedes 2030 climate target miss",
+     "25% cut projected; Bill C-39 passes.", "AP / BBC"),
+    ("AMERICAS", "shield", "Brazil enacts security amendment",
+     "Unified policing in constitution.", "UPI"),
+    ("AMERICAS", "bolt", "Haiti forces retake Carrefour sites",
+     "Power plant seized back from gangs.", "UPI"),
+    ("AMERICAS", "cuffs", "Mexico arrests four mayors in graft sweep",
+     "Mayors held in anti-graft drive.", "Bloomberg"),
+    ("OCEANIA", "island", "PNG rejects Bougainville bid",
+     "Parliament votes 81-25 against.", "ABC / Guardian"),
+    ("OCEANIA", "quake", "M5.3 quake shakes Queensland coast",
+     "Tremor off Mackay; no tsunami threat.", "Xinhua"),
+    ("OCEANIA", "flame", "Papua riots death toll rises to 10+",
+     "Towns torched after anniversary protests.", "Reuters"),
+    ("GLOBAL", "thermo", "Strongest El Nino since 1950",
+     "November first month past 2C above pre-industrial levels.", "WMO / BBC"),
+    ("GLOBAL", "spacecraft", "Europa Clipper swings past Earth",
+     "Gravity assist sends probe to Jupiter.", "NASA"),
+    ("ANTARCTICA", "icebreaker", "Polar Star heads for McMurdo",
+     "30th Antarctic resupply mission.", "USNI News"),
+]
+
+# Bottom ticker briefs: also reported on 3 December 2026.
+TICKER = [
+    "Bitcoin -12% to ~$52,000, two-year low (WSJ)",
+    "Dow 51,257 +0.63% · Nasdaq -0.45% (close)",
+    "Bad Bunny tops Spotify Wrapped, 5th time (Spotify)",
+    "MLB lockout puts opening day in doubt (AP)",
+]
+
+REGIONS = [
+    ("EUROPE", 5), ("ASIA", 4), ("MIDDLE EAST", 5), ("AFRICA", 4),
+    ("AMERICAS", 8), ("OCEANIA", 3), ("GLOBAL", 2), ("ANTARCTICA", 1),
+]
